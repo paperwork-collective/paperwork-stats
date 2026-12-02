@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-30",
-  "takenAt": "2026-11-30T19:18:39Z",
-  "previousDate": "2026-11-29",
+  "date": "2026-12-02",
+  "takenAt": "2026-12-02T02:40:01Z",
+  "previousDate": "2026-11-30",
   "trackingStarted": "2026-11-04",
-  "snapshotCount": 27,
+  "snapshotCount": 28,
   "totals": {
-    "downloads": 537314,
-    "sincePrevious": 248,
-    "last7Days": 5568,
+    "downloads": 538741,
+    "sincePrevious": 1427,
+    "last7Days": 4471,
     "last30Days": null,
-    "sinceTrackingStarted": 20834
+    "sinceTrackingStarted": 22261
   },
   "families": [
     {
       "name": "Scryber",
-      "downloads": 531752,
-      "sincePrevious": 217
+      "downloads": 532830,
+      "sincePrevious": 1078
     },
     {
       "name": "Paperwork",
-      "downloads": 5562,
-      "sincePrevious": 31
+      "downloads": 5911,
+      "sincePrevious": 349
     }
   ],
   "packages": [
@@ -30,13 +30,13 @@
       "description": "The open-source generation engine",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core",
       "latestVersion": "9.12.0",
-      "latestVersionDownloads": 0,
+      "latestVersionDownloads": 101,
       "versionCount": 120,
-      "total": 439285,
-      "sincePrevious": 157,
-      "last7Days": 4220,
+      "total": 440144,
+      "sincePrevious": 859,
+      "last7Days": 3220,
       "last30Days": null,
-      "sinceTrackingStarted": 16070,
+      "sinceTrackingStarted": 16929,
       "daily": [
         {
           "date": "2026-11-05",
@@ -141,85 +141,82 @@
         {
           "date": "2026-11-30",
           "downloads": 157
+        },
+        {
+          "date": "2026-12-02",
+          "downloads": 859
         }
       ],
       "versions": [
         {
-          "version": "6.0.4-beta",
-          "downloads": 58727,
-          "increase": 18,
-          "share": 13.4,
-          "isLatest": false
-        },
-        {
-          "version": "6.0.0.14-beta",
-          "downloads": 19238,
-          "increase": 17,
-          "share": 4.4,
-          "isLatest": false
-        },
-        {
-          "version": "9.7.4.2",
-          "downloads": 1756,
-          "increase": 16,
-          "share": 0.4,
-          "isLatest": false
-        },
-        {
-          "version": "9.7.5",
-          "downloads": 2065,
-          "increase": 14,
-          "share": 0.5,
-          "isLatest": false
-        },
-        {
           "version": "9.5.0",
-          "downloads": 23747,
-          "increase": 12,
+          "downloads": 23884,
+          "increase": 137,
           "share": 5.4,
           "isLatest": false
         },
         {
-          "version": "9.11.0",
-          "downloads": 407,
-          "increase": 8,
-          "share": 0.1,
-          "isLatest": false
-        },
-        {
-          "version": "5.1.0.2-beta",
-          "downloads": 23053,
-          "increase": 7,
-          "share": 5.2,
-          "isLatest": false
-        },
-        {
-          "version": "6.0.0.16-beta",
-          "downloads": 2568,
-          "increase": 6,
-          "share": 0.6,
-          "isLatest": false
-        },
-        {
-          "version": "9.9.1",
-          "downloads": 264,
-          "increase": 6,
-          "share": 0.1,
-          "isLatest": false
-        },
-        {
-          "version": "9.2.0.3",
-          "downloads": 27055,
-          "increase": 4,
-          "share": 6.2,
+          "version": "6.0.4-beta",
+          "downloads": 58855,
+          "increase": 128,
+          "share": 13.4,
           "isLatest": false
         },
         {
           "version": "9.12.0",
-          "downloads": 0,
-          "increase": null,
+          "downloads": 101,
+          "increase": 101,
           "share": 0.0,
           "isLatest": true
+        },
+        {
+          "version": "9.2.0.3",
+          "downloads": 27152,
+          "increase": 97,
+          "share": 6.2,
+          "isLatest": false
+        },
+        {
+          "version": "8.0.0.2-beta",
+          "downloads": 6275,
+          "increase": 70,
+          "share": 1.4,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.5",
+          "downloads": 2105,
+          "increase": 40,
+          "share": 0.5,
+          "isLatest": false
+        },
+        {
+          "version": "9.11.0",
+          "downloads": 447,
+          "increase": 40,
+          "share": 0.1,
+          "isLatest": false
+        },
+        {
+          "version": "5.0.7",
+          "downloads": 114601,
+          "increase": 38,
+          "share": 26.0,
+          "isLatest": false
+        },
+        {
+          "version": "6.0.1-beta",
+          "downloads": 29069,
+          "increase": 34,
+          "share": 6.6,
+          "isLatest": false
+        },
+        {
+          "version": "5.1.0.2-beta",
+          "downloads": 23083,
+          "increase": 30,
+          "share": 5.2,
+          "isLatest": false
         }
       ]
     },
@@ -229,13 +226,13 @@
       "description": "ASP.NET MVC integration for Scryber.Core",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core.Mvc",
       "latestVersion": "9.12.0",
-      "latestVersionDownloads": 0,
+      "latestVersionDownloads": 87,
       "versionCount": 79,
-      "total": 92467,
-      "sincePrevious": 60,
-      "last7Days": 821,
+      "total": 92686,
+      "sincePrevious": 219,
+      "last7Days": 637,
       "last30Days": null,
-      "sinceTrackingStarted": 2600,
+      "sinceTrackingStarted": 2819,
       "daily": [
         {
           "date": "2026-11-05",
@@ -340,85 +337,82 @@
         {
           "date": "2026-11-30",
           "downloads": 60
+        },
+        {
+          "date": "2026-12-02",
+          "downloads": 219
         }
       ],
       "versions": [
         {
-          "version": "6.0.0.14-beta",
-          "downloads": 9049,
-          "increase": 17,
-          "share": 9.8,
-          "isLatest": false
+          "version": "9.12.0",
+          "downloads": 87,
+          "increase": 87,
+          "share": 0.1,
+          "isLatest": true
         },
         {
-          "version": "9.9.1",
-          "downloads": 125,
-          "increase": 5,
-          "share": 0.1,
-          "isLatest": false
-        },
-        {
-          "version": "9.10.0",
-          "downloads": 115,
-          "increase": 4,
-          "share": 0.1,
+          "version": "6.0.1-beta",
+          "downloads": 30354,
+          "increase": 51,
+          "share": 32.7,
           "isLatest": false
         },
         {
           "version": "9.11.0",
-          "downloads": 60,
-          "increase": 4,
-          "share": 0.1,
-          "isLatest": false
-        },
-        {
-          "version": "6.0.1-beta",
-          "downloads": 30303,
-          "increase": 3,
-          "share": 32.8,
-          "isLatest": false
-        },
-        {
-          "version": "9.12.0-beta.1",
-          "downloads": 57,
-          "increase": 3,
+          "downloads": 98,
+          "increase": 38,
           "share": 0.1,
           "isLatest": false
         },
         {
           "version": "9.5.0",
-          "downloads": 1136,
-          "increase": 2,
+          "downloads": 1146,
+          "increase": 10,
           "share": 1.2,
           "isLatest": false
         },
         {
-          "version": "5.0.3-beta",
-          "downloads": 513,
-          "increase": 2,
-          "share": 0.6,
+          "version": "9.12.0-beta.1",
+          "downloads": 67,
+          "increase": 10,
+          "share": 0.1,
           "isLatest": false
         },
         {
-          "version": "9.8.0",
-          "downloads": 108,
+          "version": "6.0.0.14-beta",
+          "downloads": 9056,
+          "increase": 7,
+          "share": 9.8,
+          "isLatest": false
+        },
+        {
+          "version": "5.0.7",
+          "downloads": 24626,
+          "increase": 6,
+          "share": 26.6,
+          "isLatest": false
+        },
+        {
+          "version": "9.8.0-beta.8",
+          "downloads": 78,
           "increase": 2,
           "share": 0.1,
           "isLatest": false
         },
         {
-          "version": "9.8.0-beta.2",
-          "downloads": 74,
-          "increase": 2,
-          "share": 0.1,
+          "version": "9.2.0",
+          "downloads": 675,
+          "increase": 1,
+          "share": 0.7,
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 0,
-          "increase": null,
-          "share": 0.0,
-          "isLatest": true
+          "version": "9.2.0.3",
+          "downloads": 623,
+          "increase": 1,
+          "share": 0.7,
+          "isLatest": false
         }
       ]
     },
@@ -428,13 +422,13 @@
       "description": "Generate PDFs from Paperwork templates",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core",
       "latestVersion": "9.12.0",
-      "latestVersionDownloads": 0,
+      "latestVersionDownloads": 75,
       "versionCount": 21,
-      "total": 2580,
-      "sincePrevious": 4,
-      "last7Days": 208,
+      "total": 2678,
+      "sincePrevious": 98,
+      "last7Days": 218,
       "last30Days": null,
-      "sinceTrackingStarted": 854,
+      "sinceTrackingStarted": 952,
       "daily": [
         {
           "date": "2026-11-05",
@@ -539,85 +533,82 @@
         {
           "date": "2026-11-30",
           "downloads": 4
+        },
+        {
+          "date": "2026-12-02",
+          "downloads": 98
         }
       ],
       "versions": [
         {
-          "version": "9.8.1",
-          "downloads": 110,
-          "increase": 2,
-          "share": 4.3,
-          "isLatest": false
-        },
-        {
-          "version": "9.7.4.2",
-          "downloads": 142,
-          "increase": 1,
-          "share": 5.5,
-          "isLatest": false
+          "version": "9.12.0",
+          "downloads": 75,
+          "increase": 75,
+          "share": 2.8,
+          "isLatest": true
         },
         {
           "version": "9.11.0",
-          "downloads": 106,
+          "downloads": 127,
+          "increase": 21,
+          "share": 4.7,
+          "isLatest": false
+        },
+        {
+          "version": "1.1.0",
+          "downloads": 145,
           "increase": 1,
-          "share": 4.1,
+          "share": 5.4,
+          "isLatest": false
+        },
+        {
+          "version": "9.8.0",
+          "downloads": 122,
+          "increase": 1,
+          "share": 4.6,
           "isLatest": false
         },
         {
           "version": "9.6.0.4",
           "downloads": 159,
           "increase": 0,
-          "share": 6.2,
+          "share": 5.9,
           "isLatest": false
         },
         {
           "version": "9.7.4.4",
           "downloads": 155,
           "increase": 0,
-          "share": 6.0,
+          "share": 5.8,
           "isLatest": false
         },
         {
           "version": "1.2.0",
           "downloads": 154,
           "increase": 0,
-          "share": 6.0,
-          "isLatest": false
-        },
-        {
-          "version": "1.1.0",
-          "downloads": 144,
-          "increase": 0,
-          "share": 5.6,
+          "share": 5.8,
           "isLatest": false
         },
         {
           "version": "9.7.5",
           "downloads": 143,
           "increase": 0,
-          "share": 5.5,
+          "share": 5.3,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.4.2",
+          "downloads": 142,
+          "increase": 0,
+          "share": 5.3,
           "isLatest": false
         },
         {
           "version": "1.0.0",
           "downloads": 139,
           "increase": 0,
-          "share": 5.4,
-          "isLatest": false
-        },
-        {
-          "version": "9.6.0.1",
-          "downloads": 133,
-          "increase": 0,
           "share": 5.2,
           "isLatest": false
-        },
-        {
-          "version": "9.12.0",
-          "downloads": 0,
-          "increase": null,
-          "share": 0.0,
-          "isLatest": true
         }
       ]
     },
@@ -627,13 +618,13 @@
       "description": "Configuration, assets, maps and auth for Paperwork.Core apps",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core.Extensions",
       "latestVersion": "9.12.0",
-      "latestVersionDownloads": 0,
+      "latestVersionDownloads": 84,
       "versionCount": 12,
-      "total": 1175,
-      "sincePrevious": 18,
-      "last7Days": 132,
+      "total": 1300,
+      "sincePrevious": 125,
+      "last7Days": 194,
       "last30Days": null,
-      "sinceTrackingStarted": 526,
+      "sinceTrackingStarted": 651,
       "daily": [
         {
           "date": "2026-11-05",
@@ -738,85 +729,82 @@
         {
           "date": "2026-11-30",
           "downloads": 18
+        },
+        {
+          "date": "2026-12-02",
+          "downloads": 125
         }
       ],
       "versions": [
         {
+          "version": "9.12.0",
+          "downloads": 84,
+          "increase": 84,
+          "share": 6.5,
+          "isLatest": true
+        },
+        {
           "version": "9.11.0",
-          "downloads": 58,
-          "increase": 3,
-          "share": 4.9,
+          "downloads": 96,
+          "increase": 38,
+          "share": 7.4,
+          "isLatest": false
+        },
+        {
+          "version": "9.9.1",
+          "downloads": 111,
+          "increase": 1,
+          "share": 8.5,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.4.6",
+          "downloads": 107,
+          "increase": 1,
+          "share": 8.2,
+          "isLatest": false
+        },
+        {
+          "version": "9.8.2",
+          "downloads": 105,
+          "increase": 1,
+          "share": 8.1,
           "isLatest": false
         },
         {
           "version": "1.0.0",
           "downloads": 122,
-          "increase": 2,
-          "share": 10.4,
-          "isLatest": false
-        },
-        {
-          "version": "1.0.1",
-          "downloads": 111,
-          "increase": 2,
+          "increase": 0,
           "share": 9.4,
-          "isLatest": false
-        },
-        {
-          "version": "9.9.1",
-          "downloads": 110,
-          "increase": 2,
-          "share": 9.4,
-          "isLatest": false
-        },
-        {
-          "version": "9.7.4.6",
-          "downloads": 106,
-          "increase": 2,
-          "share": 9.0,
-          "isLatest": false
-        },
-        {
-          "version": "9.8.2",
-          "downloads": 104,
-          "increase": 2,
-          "share": 8.9,
           "isLatest": false
         },
         {
           "version": "9.7.4.5",
           "downloads": 119,
-          "increase": 1,
-          "share": 10.1,
+          "increase": 0,
+          "share": 9.2,
           "isLatest": false
         },
         {
           "version": "9.7.5",
           "downloads": 118,
-          "increase": 1,
-          "share": 10.0,
+          "increase": 0,
+          "share": 9.1,
+          "isLatest": false
+        },
+        {
+          "version": "1.0.1",
+          "downloads": 111,
+          "increase": 0,
+          "share": 8.5,
           "isLatest": false
         },
         {
           "version": "9.7.4.4",
           "downloads": 110,
-          "increase": 1,
-          "share": 9.4,
+          "increase": 0,
+          "share": 8.5,
           "isLatest": false
-        },
-        {
-          "version": "9.9.0",
-          "downloads": 109,
-          "increase": 1,
-          "share": 9.3,
-          "isLatest": false
-        },
-        {
-          "version": "9.12.0",
-          "downloads": 0,
-          "increase": null,
-          "share": 0.0,
-          "isLatest": true
         }
       ]
     },
@@ -826,13 +814,13 @@
       "description": "The paperwork command line tool",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.CLI",
       "latestVersion": "9.12.0",
-      "latestVersionDownloads": 0,
+      "latestVersionDownloads": 84,
       "versionCount": 16,
-      "total": 1807,
-      "sincePrevious": 9,
-      "last7Days": 187,
+      "total": 1933,
+      "sincePrevious": 126,
+      "last7Days": 202,
       "last30Days": null,
-      "sinceTrackingStarted": 784,
+      "sinceTrackingStarted": 910,
       "daily": [
         {
           "date": "2026-11-05",
@@ -937,85 +925,82 @@
         {
           "date": "2026-11-30",
           "downloads": 9
+        },
+        {
+          "date": "2026-12-02",
+          "downloads": 126
         }
       ],
       "versions": [
         {
-          "version": "9.9.1.1",
-          "downloads": 114,
-          "increase": 3,
-          "share": 6.3,
-          "isLatest": false
+          "version": "9.12.0",
+          "downloads": 84,
+          "increase": 84,
+          "share": 4.3,
+          "isLatest": true
         },
         {
           "version": "9.11.0",
-          "downloads": 65,
-          "increase": 2,
-          "share": 3.6,
-          "isLatest": false
-        },
-        {
-          "version": "9.9.0",
-          "downloads": 112,
-          "increase": 1,
-          "share": 6.2,
-          "isLatest": false
-        },
-        {
-          "version": "9.9.1",
-          "downloads": 108,
-          "increase": 1,
-          "share": 6.0,
-          "isLatest": false
-        },
-        {
-          "version": "9.8.2.1",
-          "downloads": 107,
-          "increase": 1,
-          "share": 5.9,
-          "isLatest": false
-        },
-        {
-          "version": "9.8.0",
-          "downloads": 105,
-          "increase": 1,
-          "share": 5.8,
+          "downloads": 104,
+          "increase": 39,
+          "share": 5.4,
           "isLatest": false
         },
         {
           "version": "1.2.0",
-          "downloads": 197,
-          "increase": 0,
-          "share": 10.9,
+          "downloads": 198,
+          "increase": 1,
+          "share": 10.2,
+          "isLatest": false
+        },
+        {
+          "version": "1.0.0",
+          "downloads": 134,
+          "increase": 1,
+          "share": 6.9,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.5",
+          "downloads": 123,
+          "increase": 1,
+          "share": 6.4,
           "isLatest": false
         },
         {
           "version": "1.1.0",
           "downloads": 151,
           "increase": 0,
-          "share": 8.4,
-          "isLatest": false
-        },
-        {
-          "version": "1.0.0",
-          "downloads": 133,
-          "increase": 0,
-          "share": 7.4,
+          "share": 7.8,
           "isLatest": false
         },
         {
           "version": "9.7.4.4",
           "downloads": 126,
           "increase": 0,
-          "share": 7.0,
+          "share": 6.5,
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 0,
-          "increase": null,
-          "share": 0.0,
-          "isLatest": true
+          "version": "9.7.4.2",
+          "downloads": 124,
+          "increase": 0,
+          "share": 6.4,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.4.5",
+          "downloads": 122,
+          "increase": 0,
+          "share": 6.3,
+          "isLatest": false
+        },
+        {
+          "version": "9.7.4.3",
+          "downloads": 117,
+          "increase": 0,
+          "share": 6.1,
+          "isLatest": false
         }
       ]
     }
