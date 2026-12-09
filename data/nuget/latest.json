@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-08",
-  "takenAt": "2026-12-08T18:33:14Z",
-  "previousDate": "2026-12-07",
+  "date": "2026-12-09",
+  "takenAt": "2026-12-09T21:06:54Z",
+  "previousDate": "2026-12-08",
   "trackingStarted": "2026-11-04",
-  "snapshotCount": 34,
+  "snapshotCount": 35,
   "totals": {
     "downloads": 539214,
     "sincePrevious": 0,
-    "last7Days": 1900,
-    "last30Days": 19013,
+    "last7Days": 473,
+    "last30Days": 18799,
     "sinceTrackingStarted": 22734
   },
   "families": [
@@ -34,14 +34,10 @@
       "versionCount": 120,
       "total": 440491,
       "sincePrevious": 0,
-      "last7Days": 1206,
-      "last30Days": 14290,
+      "last7Days": 347,
+      "last30Days": 14146,
       "sinceTrackingStarted": 17276,
       "daily": [
-        {
-          "date": "2026-11-09",
-          "downloads": 144
-        },
         {
           "date": "2026-11-10",
           "downloads": 912
@@ -153,6 +149,10 @@
         {
           "date": "2026-12-08",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-09",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -245,14 +245,10 @@
       "versionCount": 79,
       "total": 92752,
       "sincePrevious": 0,
-      "last7Days": 285,
-      "last30Days": 2582,
+      "last7Days": 66,
+      "last30Days": 2547,
       "sinceTrackingStarted": 2885,
       "daily": [
-        {
-          "date": "2026-11-09",
-          "downloads": 35
-        },
         {
           "date": "2026-11-10",
           "downloads": 121
@@ -364,6 +360,10 @@
         {
           "date": "2026-12-08",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-09",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -456,14 +456,10 @@
       "versionCount": 21,
       "total": 2689,
       "sincePrevious": 0,
-      "last7Days": 109,
-      "last30Days": 737,
+      "last7Days": 11,
+      "last30Days": 723,
       "sinceTrackingStarted": 963,
       "daily": [
-        {
-          "date": "2026-11-09",
-          "downloads": 14
-        },
         {
           "date": "2026-11-10",
           "downloads": 49
@@ -575,6 +571,10 @@
         {
           "date": "2026-12-08",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-09",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -667,14 +667,10 @@
       "versionCount": 12,
       "total": 1318,
       "sincePrevious": 0,
-      "last7Days": 143,
-      "last30Days": 600,
+      "last7Days": 18,
+      "last30Days": 590,
       "sinceTrackingStarted": 669,
       "daily": [
-        {
-          "date": "2026-11-09",
-          "downloads": 10
-        },
         {
           "date": "2026-11-10",
           "downloads": 42
@@ -786,6 +782,10 @@
         {
           "date": "2026-12-08",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-09",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -878,14 +878,10 @@
       "versionCount": 16,
       "total": 1964,
       "sincePrevious": 0,
-      "last7Days": 157,
-      "last30Days": 804,
+      "last7Days": 31,
+      "last30Days": 793,
       "sinceTrackingStarted": 941,
       "daily": [
-        {
-          "date": "2026-11-09",
-          "downloads": 11
-        },
         {
           "date": "2026-11-10",
           "downloads": 124
@@ -996,6 +992,10 @@
         },
         {
           "date": "2026-12-08",
+          "downloads": 0
+        },
+        {
+          "date": "2026-12-09",
           "downloads": 0
         }
       ],
