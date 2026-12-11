@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-10",
-  "takenAt": "2026-12-10T22:50:49Z",
-  "previousDate": "2026-12-09",
+  "date": "2026-12-11",
+  "takenAt": "2026-12-11T23:35:50Z",
+  "previousDate": "2026-12-10",
   "trackingStarted": "2026-11-04",
-  "snapshotCount": 36,
+  "snapshotCount": 37,
   "totals": {
     "downloads": 539214,
     "sincePrevious": 0,
     "last7Days": 0,
-    "last30Days": 17551,
+    "last30Days": 15972,
     "sinceTrackingStarted": 22734
   },
   "families": [
@@ -29,19 +29,15 @@
       "family": "Scryber",
       "description": "The open-source generation engine",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core",
-      "latestVersion": "9.12.0",
-      "latestVersionDownloads": 133,
-      "versionCount": 120,
+      "latestVersion": "9.12.1",
+      "latestVersionDownloads": 0,
+      "versionCount": 121,
       "total": 440491,
       "sincePrevious": 0,
       "last7Days": 0,
-      "last30Days": 13234,
+      "last30Days": 12187,
       "sinceTrackingStarted": 17276,
       "daily": [
-        {
-          "date": "2026-11-11",
-          "downloads": 1047
-        },
         {
           "date": "2026-11-12",
           "downloads": 147
@@ -153,6 +149,10 @@
         {
           "date": "2026-12-10",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-11",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -227,9 +227,9 @@
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 133,
-          "increase": 0,
+          "version": "9.12.1",
+          "downloads": 0,
+          "increase": null,
           "share": 0.0,
           "isLatest": true
         }
@@ -240,19 +240,15 @@
       "family": "Scryber",
       "description": "ASP.NET MVC integration for Scryber.Core",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core.Mvc",
-      "latestVersion": "9.12.0",
-      "latestVersionDownloads": 93,
-      "versionCount": 79,
+      "latestVersion": "9.12.1",
+      "latestVersionDownloads": 0,
+      "versionCount": 80,
       "total": 92752,
       "sincePrevious": 0,
       "last7Days": 0,
-      "last30Days": 2426,
+      "last30Days": 2208,
       "sinceTrackingStarted": 2885,
       "daily": [
-        {
-          "date": "2026-11-11",
-          "downloads": 218
-        },
         {
           "date": "2026-11-12",
           "downloads": 8
@@ -364,6 +360,10 @@
         {
           "date": "2026-12-10",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-11",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -438,10 +438,10 @@
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 93,
-          "increase": 0,
-          "share": 0.1,
+          "version": "9.12.1",
+          "downloads": 0,
+          "increase": null,
+          "share": 0.0,
           "isLatest": true
         }
       ]
@@ -451,19 +451,15 @@
       "family": "Paperwork",
       "description": "Generate PDFs from Paperwork templates",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core",
-      "latestVersion": "9.12.0",
-      "latestVersionDownloads": 82,
-      "versionCount": 21,
+      "latestVersion": "9.12.1",
+      "latestVersionDownloads": 0,
+      "versionCount": 22,
       "total": 2689,
       "sincePrevious": 0,
       "last7Days": 0,
-      "last30Days": 674,
+      "last30Days": 589,
       "sinceTrackingStarted": 963,
       "daily": [
-        {
-          "date": "2026-11-11",
-          "downloads": 85
-        },
         {
           "date": "2026-11-12",
           "downloads": 31
@@ -575,6 +571,10 @@
         {
           "date": "2026-12-10",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-11",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -649,10 +649,10 @@
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 82,
-          "increase": 0,
-          "share": 3.0,
+          "version": "9.12.1",
+          "downloads": 0,
+          "increase": null,
+          "share": 0.0,
           "isLatest": true
         }
       ]
@@ -662,19 +662,15 @@
       "family": "Paperwork",
       "description": "Configuration, assets, maps and auth for Paperwork.Core apps",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core.Extensions",
-      "latestVersion": "9.12.0",
-      "latestVersionDownloads": 90,
-      "versionCount": 12,
+      "latestVersion": "9.12.1",
+      "latestVersionDownloads": 0,
+      "versionCount": 13,
       "total": 1318,
       "sincePrevious": 0,
       "last7Days": 0,
-      "last30Days": 548,
+      "last30Days": 420,
       "sinceTrackingStarted": 669,
       "daily": [
-        {
-          "date": "2026-11-11",
-          "downloads": 128
-        },
         {
           "date": "2026-11-12",
           "downloads": 4
@@ -786,6 +782,10 @@
         {
           "date": "2026-12-10",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-11",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -860,10 +860,10 @@
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 90,
-          "increase": 0,
-          "share": 6.8,
+          "version": "9.12.1",
+          "downloads": 0,
+          "increase": null,
+          "share": 0.0,
           "isLatest": true
         }
       ]
@@ -879,13 +879,9 @@
       "total": 1964,
       "sincePrevious": 0,
       "last7Days": 0,
-      "last30Days": 669,
+      "last30Days": 568,
       "sinceTrackingStarted": 941,
       "daily": [
-        {
-          "date": "2026-11-11",
-          "downloads": 101
-        },
         {
           "date": "2026-11-12",
           "downloads": 14
@@ -996,6 +992,10 @@
         },
         {
           "date": "2026-12-10",
+          "downloads": 0
+        },
+        {
+          "date": "2026-12-11",
           "downloads": 0
         }
       ],
