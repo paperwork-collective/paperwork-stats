@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-15",
-  "takenAt": "2026-12-15T01:52:24Z",
-  "previousDate": "2026-12-13",
+  "date": "2026-12-16",
+  "takenAt": "2026-12-16T02:22:54Z",
+  "previousDate": "2026-12-15",
   "trackingStarted": "2026-11-04",
-  "snapshotCount": 40,
+  "snapshotCount": 41,
   "totals": {
     "downloads": 539214,
     "sincePrevious": 0,
@@ -29,19 +29,15 @@
       "family": "Scryber",
       "description": "The open-source generation engine",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core",
-      "latestVersion": "9.12.1",
+      "latestVersion": "9.12.2",
       "latestVersionDownloads": 0,
-      "versionCount": 121,
+      "versionCount": 122,
       "total": 440491,
       "sincePrevious": 0,
       "last7Days": 0,
       "last30Days": 12040,
       "sinceTrackingStarted": 17276,
       "daily": [
-        {
-          "date": "2026-11-16",
-          "downloads": 0
-        },
         {
           "date": "2026-11-17",
           "downloads": 2806
@@ -149,6 +145,10 @@
         {
           "date": "2026-12-15",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-16",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -223,9 +223,9 @@
           "isLatest": false
         },
         {
-          "version": "9.12.1",
+          "version": "9.12.2",
           "downloads": 0,
-          "increase": 0,
+          "increase": null,
           "share": 0.0,
           "isLatest": true
         }
@@ -236,19 +236,15 @@
       "family": "Scryber",
       "description": "ASP.NET MVC integration for Scryber.Core",
       "nugetUrl": "https://www.nuget.org/packages/Scryber.Core.Mvc",
-      "latestVersion": "9.12.1",
+      "latestVersion": "9.12.2",
       "latestVersionDownloads": 0,
-      "versionCount": 80,
+      "versionCount": 81,
       "total": 92752,
       "sincePrevious": 0,
       "last7Days": 0,
       "last30Days": 2200,
       "sinceTrackingStarted": 2885,
       "daily": [
-        {
-          "date": "2026-11-16",
-          "downloads": 0
-        },
         {
           "date": "2026-11-17",
           "downloads": 409
@@ -356,6 +352,10 @@
         {
           "date": "2026-12-15",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-16",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -430,9 +430,9 @@
           "isLatest": false
         },
         {
-          "version": "9.12.1",
+          "version": "9.12.2",
           "downloads": 0,
-          "increase": 0,
+          "increase": null,
           "share": 0.0,
           "isLatest": true
         }
@@ -443,19 +443,15 @@
       "family": "Paperwork",
       "description": "Generate PDFs from Paperwork templates",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core",
-      "latestVersion": "9.12.1",
+      "latestVersion": "9.12.2",
       "latestVersionDownloads": 0,
-      "versionCount": 22,
+      "versionCount": 23,
       "total": 2689,
       "sincePrevious": 0,
       "last7Days": 0,
       "last30Days": 558,
       "sinceTrackingStarted": 963,
       "daily": [
-        {
-          "date": "2026-11-16",
-          "downloads": 0
-        },
         {
           "date": "2026-11-17",
           "downloads": 112
@@ -563,6 +559,10 @@
         {
           "date": "2026-12-15",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-16",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -637,9 +637,9 @@
           "isLatest": false
         },
         {
-          "version": "9.12.1",
+          "version": "9.12.2",
           "downloads": 0,
-          "increase": 0,
+          "increase": null,
           "share": 0.0,
           "isLatest": true
         }
@@ -650,19 +650,15 @@
       "family": "Paperwork",
       "description": "Configuration, assets, maps and auth for Paperwork.Core apps",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.Core.Extensions",
-      "latestVersion": "9.12.1",
+      "latestVersion": "9.12.2",
       "latestVersionDownloads": 0,
-      "versionCount": 13,
+      "versionCount": 14,
       "total": 1318,
       "sincePrevious": 0,
       "last7Days": 0,
       "last30Days": 416,
       "sinceTrackingStarted": 669,
       "daily": [
-        {
-          "date": "2026-11-16",
-          "downloads": 0
-        },
         {
           "date": "2026-11-17",
           "downloads": 86
@@ -770,6 +766,10 @@
         {
           "date": "2026-12-15",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-16",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -844,9 +844,9 @@
           "isLatest": false
         },
         {
-          "version": "9.12.1",
+          "version": "9.12.2",
           "downloads": 0,
-          "increase": 0,
+          "increase": null,
           "share": 0.0,
           "isLatest": true
         }
@@ -857,19 +857,15 @@
       "family": "Paperwork",
       "description": "The paperwork command line tool",
       "nugetUrl": "https://www.nuget.org/packages/Paperwork.CLI",
-      "latestVersion": "9.12.0",
-      "latestVersionDownloads": 93,
-      "versionCount": 16,
+      "latestVersion": "9.12.2",
+      "latestVersionDownloads": 0,
+      "versionCount": 17,
       "total": 1964,
       "sincePrevious": 0,
       "last7Days": 0,
       "last30Days": 554,
       "sinceTrackingStarted": 941,
       "daily": [
-        {
-          "date": "2026-11-16",
-          "downloads": 0
-        },
         {
           "date": "2026-11-17",
           "downloads": 110
@@ -977,6 +973,10 @@
         {
           "date": "2026-12-15",
           "downloads": 0
+        },
+        {
+          "date": "2026-12-16",
+          "downloads": 0
         }
       ],
       "versions": [
@@ -1051,10 +1051,10 @@
           "isLatest": false
         },
         {
-          "version": "9.12.0",
-          "downloads": 93,
-          "increase": 0,
-          "share": 4.7,
+          "version": "9.12.2",
+          "downloads": 0,
+          "increase": null,
+          "share": 0.0,
           "isLatest": true
         }
       ]
